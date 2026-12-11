@@ -4,8 +4,13 @@ const morgan = require('morgan');
 const app = express();
 app.use(morgan('dev'));
 
+require('dotenv').config();
+require('./lib/dbConnect');
+
 app.set('views', './views');
 app.set('view engine', 'ejs');
+app.use(express.static('public'));
+
 
 app.get('/', (req, res) => {
     res.render('index', {message: 'Hello World'});

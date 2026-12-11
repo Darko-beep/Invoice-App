@@ -7,15 +7,22 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "dev": "node index.js ",
-    "start": "nodemon index.js"
+    "dev": "nodemon index.js",
+    "watch:css": "npx @tailwindcss/cli -i ./public/css/input.css -o ./public/css/output.css --watch",
+    "build:css": "npx @tailwindcss/cli -i ./public/css/input.css -o ./public/css/output.css --minify"
   },
   "devDependencies": {
-    "nodemon": "^3.1.14"
+    "@tailwindcss/cli": "^4.3.5",
+    "daisyui": "^5.8.3",
+    "nodemon": "^3.1.14",
+    "tailwindcss": "^4.3.5"
   },
   "dependencies": {
+    "dotenv": "^18.0.10",
     "ejs": "^7.0.2",
     "express": "^5.3.0",
+    "mongodb": "^7.10.0",
+    "mongoose": "^9.13.4",
     "morgan": "^1.12.1"
   }
 }
