@@ -4,16 +4,19 @@ const morgan = require('morgan');
 const app = express();
 app.use(morgan('dev'));
 
+app.set('views', './views');
+app.set('view engine', 'ejs');
+
 app.get('/', (req, res) => {
-    res.send('Hello, World!');
+    res.render('index', {message: 'Hello World'});
 });
 
 app.get('/contact', (req, res) => {
-    res.send('Contact Page');
+    res.render('contact', {message: 'Contact Page'});;
 });
 
 app.get('/about', (req, res) => {
-    res.send('About Page');
+    res.render('about', {message: 'About Page'});
 });
 
 // app.get('*', (req, res) => {
