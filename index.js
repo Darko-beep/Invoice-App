@@ -1,29 +1,28 @@
-// creating a server 
-//http
-const http = require('http');
+const express = require('express');
+const morgan = require('morgan');
 
+const app = express();
+app.use(morgan('dev'));
 
-const server = http.createServer((req,res)=>{
-    // console.log(req.url);
-    // res.end('hello world');
+app.get('/', (req, res) => {
+    res.send('Hello, World!');
+});
 
-    // routing in node.js
-    const { url } = req;
-     console.log(url);
-     if(url === '/') {
-     res.end('Hello From Node.js');
-     } else if (url === '/contact') {
-    res.end('The Contact Page');
-    } else if (url === '/about') {
-    res.end('The About Page');
-    } else {
-    res.writeHead(404)
-    res.end('Not Found');
-    }
- });
+app.get('/contact', (req, res) => {
+    res.send('Contact Page');
+});
+
+app.get('/about', (req, res) => {
+    res.send('About Page');
+});
+
+// app.get('*', (req, res) => {
+//     res.status(404).send('404 Not Found');
+// });
+
 
 const PORT = 3000;
 
-server.listen(PORT, () => {
-    console.log('Server is Live');
+app.listen(PORT, () => {
+    console.log(`Server is running on http://localhost:${PORT}`);
 });
