@@ -1,20 +1,12 @@
 {
   "name": "finly",
   "version": "1.0.0",
-  "description": "",
+  "description": "mern stack invoice app",
+  "license": "ISC",
+  "author": "Darko Frederick",
+  "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "dev": "node index.js",
-    "start": "nodemon index.js"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "devDependencies": {
-    "nodemon": "^3.1.14"
-  },
-  "dependencies": {
-    "express": "^5.3.0"
+    "dev": "node index.js "
   }
 }
