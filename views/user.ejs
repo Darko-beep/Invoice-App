@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+  <%- include('./partials/head') %>
+  <body>
+    <div class="m-4">
+      <h1 class="text-emerald-500 text-2xl font-bold"><%= message %></h1>
+      <% if (user) { %>
+        <p class="mt-2">Email: <%= user.email %></p>
+        <p>Password: <%= user.password %></p>
+      <% } %>
+    </div>
+  </body>
+</html>

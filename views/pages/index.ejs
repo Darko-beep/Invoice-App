@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <%- include('../partials/head') %>
+  <body class="min-h-screen bg-slate-50 text-slate-900 antialiased">
+    <header class="border-b border-slate-200 bg-white">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+        <a href="/" class="flex items-center gap-2.5 text-emerald-600">
+          <i class="fa-solid fa-coins text-2xl" aria-hidden="true"></i>
+          <span class="text-2xl font-bold tracking-tight">Finly</span>
+        </a>
+        <div class="flex items-center gap-3">
+          <a
+            href="/login"
+            class="rounded-lg px-4 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100"
+          >
+            Log in
+          </a>
+          <a
+            href="/signup"
+            class="rounded-lg bg-emerald-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-emerald-700"
+          >
+            Sign up
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-4 py-12 md:grid-cols-2 md:py-20">
+      <div class="space-y-6">
+        <h1 class="text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl">
+          Welcome to Finly!
+        </h1>
+        <p class="text-lg font-medium text-slate-700">
+          The invoicing software for small business and freelancer.
+        </p>
+        <p class="text-base leading-relaxed text-slate-600">
+          Create professional invoices in an instant with smart invoicing software.
+        </p>
+        <div class="pt-2">
+          <a
+            href="/login"
+            class="inline-flex items-center gap-2 rounded-lg bg-emerald-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-700"
+          >
+            <span>Log in</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="flex justify-center">
+        <img
+          src="https://g.codewithnathan.com/revenue-bro.png"
+          alt="Finly invoicing illustration"
+          class="w-full max-w-md rounded-xl object-contain"
+        />
+      </div>
+    </main>
+
+    <%- include('../partials/script') %>
+  </body>
+</html>

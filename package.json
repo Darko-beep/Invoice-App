@@ -1,28 +1,41 @@
 {
   "name": "finly",
   "version": "1.0.0",
-  "description": "mern stack invoice app",
-  "license": "ISC",
-  "author": "Darko Frederick",
-  "type": "commonjs",
+  "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon index.js",
-    "watch:css": "npx @tailwindcss/cli -i ./public/css/input.css -o ./public/css/output.css --watch",
-    "build:css": "npx @tailwindcss/cli -i ./public/css/input.css -o ./public/css/output.css --minify"
+    "start": "node index.js",
+    "css:watch": "tailwindcss -i ./src/input.css -o ./public/styles.css --watch",
+    "dev": "concurrently \"nodemon index.js\" \"npm run css:watch\""
   },
-  "devDependencies": {
-    "@tailwindcss/cli": "^4.3.5",
-    "daisyui": "^5.8.3",
-    "nodemon": "^3.1.14",
-    "tailwindcss": "^4.3.5"
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Darko-beep/Invoice-App.git"
   },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Darko-beep/Invoice-App/issues"
+  },
+  "homepage": "https://github.com/Darko-beep/Invoice-App#readme",
   "dependencies": {
+    "bcrypt": "^6.0.0",
+    "connect-flash": "^0.1.1",
     "dotenv": "^18.0.10",
     "ejs": "^7.0.2",
     "express": "^5.3.0",
-    "mongodb": "^7.10.0",
+    "express-session": "^1.19.0",
+    "express-validator": "^7.3.2",
     "mongoose": "^9.13.4",
     "morgan": "^1.12.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "concurrently": "^10.1.0",
+    "daisyui": "^5.8.3",
+    "nodemon": "^3.1.14",
+    "tailwindcss": "^4.3.5"
   }
 }
